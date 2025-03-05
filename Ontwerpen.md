@@ -18,6 +18,9 @@ Ik heb ook een stuk visuele hiërarchie toegepast, een voorbeeld hiervan zijn de
 #### Gehele uitleg
 De gehele uitleg van de praatplaat is: Ik die een bergbeklim opweg naar het afstuderen van mijn studie. De weg naar het afstuderen is niet makkelijk het is een grote berg met meerdere milestones, ik heb zweet op me voorhoofd en heb een grote tas op me rug (persoonlijke omstandigheden) die het nog zwaarder maakt voor me. Ik heb al een paar medailles van de vorige milestones. Toch zet ik alles op alles om naar boven te lopen om af te studeren en de 2 gedragsindicatoren samenwerken en communiceren goed te begrijpen en ook makkelijk af te ronden en dan natuurlijk de grote trofee omhoog houden :)
 
+NA FEEDBACK:
+Ik heb moeite met de 2 gedragsindicatoren, 1 is omdat ik minder op school ben omdat me vader ziek was en de ander is omdat ik niet zo erg houd van met nieuwe mensen om te gaan/praten. Ik ben altijd al best op mezelf alleen als ik iemand goed ken open ik me naar diegene. Ik denk dat het misschien daaraan ligt.
+
 * Mount FDND = Opleiding
 * Milestone = Gedragsindicatoren
 * Zweet op voorhoofd & rugzak = Zwaarder doordat me vader ziek was maar toch me best doe
