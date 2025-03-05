@@ -31,3 +31,10 @@ Nee
 Ik denk dat ik dan een baan heb gevonden als front-end developer en heb het gezellig met mijn collega's. Als ik er al aan denk word ik er blij van. Ik hoop in een kantoor te gaan zitten met 2/3 grote schermen waardoor je goede overzicht hebt van meerdere dingen die je open hebt staan en niet heletijd hoeft te tabben. Dit is iets wat ik erg zou vinden. Mijn ideale situatie zou zo eruit zien:
 
 ![image](https://github.com/user-attachments/assets/a9809464-7f7f-4de9-9177-80dc1e8695bb)
+
+NA FEEDBACK:
+Na feedback te krijgen van Charley heb ik de tekening een beetje veranderd. Ik heb meerdere personen toegevoegd, omdat ik hierboven praatte over collega's als ik dan in mijn eentje zit zou mijn beeld niet kloppen met de tekening. Verder wou zij ook een spraakwolk, met iets wat ik zou denken/voelen op het moment dat ik daar ben i.p.v op school.
+
+![image](https://github.com/user-attachments/assets/4f58315c-9b18-4a7f-8320-cf36c5d9eccc)
+
+
