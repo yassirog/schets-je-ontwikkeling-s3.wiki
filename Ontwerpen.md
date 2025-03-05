@@ -15,7 +15,7 @@ Je ziet dat ik medailles heb om me nek heen heb van de "vorige" gedragsindicator
 Ik heb ook een stuk visuele hiërarchie toegepast, een voorbeeld hiervan zijn de medailles en de trofee. De medailles zijn kleinere prestaties dus zijn de medailles ook kleiner. De trofee daaraantegen is afstuderen dus een veel grotere prestatie.
 
 
-### Gehele uitleg
+#### Gehele uitleg
 De gehele uitleg van de praatplaat is: Ik die een bergbeklim opweg naar het afstuderen van mijn studie. De weg naar het afstuderen is niet makkelijk het is een grote berg met meerdere milestones, ik heb zweet op me voorhoofd en heb een grote tas op me rug (persoonlijke omstandigheden) die het nog zwaarder maakt voor me. Ik heb al een paar medailles van de vorige milestones. Toch zet ik alles op alles om naar boven te lopen om af te studeren en de 2 gedragsindicatoren samenwerken en communiceren goed te begrijpen en ook makkelijk af te ronden en dan natuurlijk de grote trofee omhoog houden :)
 
 * Mount FDND = Opleiding
@@ -24,3 +24,19 @@ De gehele uitleg van de praatplaat is: Ik die een bergbeklim opweg naar het afst
 * Medailles om me nek  = Gedragsindicatoren die ik al heb gehaald / al goed onder de knie heb 
 * Medailles om een milestone = Gedragsindicatoren waar ik nog moeite mee heb
 * Trofee = Afstuderen
+
+------
+
+- [x] Er duidelijk aandacht is besteed aan de tekening, lees: geen koffievlekken, gevouwen hoeken etc.
+
+_Tekening is via Figma gemaakt dus deze dingen zijn niet mogelijk_
+- [x] De tekening leesbaar en overzichtelijk is.
+
+De tekening is leesbaar en is overzichtelijk, omdat ik het minimalistisch heb gelaten zo is het niet te druk en overzichtelijker.
+- [x] De praatplaat een duidelijk leesbare titel heeft die de lading van de tekening dekt.
+
+De titel is Mount FDND die verwijst naar Mount Everest, die was wel duidelijk.
+
+- [x] De praatplaat genoeg informatie bevat om een gesprek te voeren over jouw ontwikkeling.
+
+Ik denk dat ik erg duidelijk heb gemaakt dat je een gesprek kan hebben met me over hoe, waarom ik moeite heb met die gedragsindicatoren en hoe ik hiermee te werk moet gaan om dit te fixen.
