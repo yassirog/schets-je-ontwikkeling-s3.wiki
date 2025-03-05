@@ -1,1 +1,1 @@
-Welcome to the schets-je-ontwikkeling-s3 wiki!
+Welkom op mijn schets je ontwikkeling voor Semester 3
