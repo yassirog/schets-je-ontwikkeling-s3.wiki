@@ -1,5 +1,5 @@
 Bedenk en teken een titel voor jouw tekening.
-## Mount FDND
+## Mount FDND -- Nieuwe Titel = Grote verbetering maar met moeite
 ![image](https://github.com/user-attachments/assets/555e82c3-fcd1-4d6e-8648-e0d7e9f1ef6d)
 
 #### Kleur
